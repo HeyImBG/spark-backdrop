@@ -1,0 +1,7 @@
+{
+  "name": "spark-backdrop",
+  "version": "0.1.0",
+  "description": "Dim dotted Claude-style spark drawn behind the Claude Code fullscreen terminal, like Codex's idle logo",
+  "author": { "name": "HeyImBG" },
+  "license": "MIT"
+}
